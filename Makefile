@@ -1,5 +1,5 @@
 CC ?= cc
-CFLAGS ?= -O2 -Wall -Wextra
+CFLAGS ?= -O2 -static -Wall -Wextra
 PREFIX ?= /usr/local
 
 .PHONY: all install uninstall clean
